@@ -8,6 +8,7 @@ exports['[HS]System_Bank']:verifyChaveCreate(player) -- elemento player
 exports['[HS]System_Bank']:setDivida(player, 'Multa', 100) -- elemento player, tipo, valor
 exports['[HS]System_Bank']:create_account(player) -- elemento player
 exports['[HS]System_Bank']:getAccountBanking(player) -- elemento player
+exports['[HS]System_Bank']:getMyPix(player) -- elemento player
 exports['[HS]System_Bank']:sendPix(player, 100, chave) -- elemento player, valor, chave
 exports['[HS]System_Bank']:create_account(player) -- elemento player
 exports['[HS]System_Bank']:getDividas(player, divida) -- elemento player, divida que deseja pesquisar
