@@ -10,6 +10,7 @@ exports['[HS]System_Bank']:create_account(player) -- elemento player
 exports['[HS]System_Bank']:getAccountBanking(player) -- elemento player
 exports['[HS]System_Bank']:getMyPix(player) -- elemento player
 exports['[HS]System_Bank']:sendPix(player, 100, chave) -- elemento player, valor, chave
+exports['[HS]System_Bank']:sendPixMarket(100, chave) -- valor, chave
 exports['[HS]System_Bank']:create_account(player) -- elemento player
 exports['[HS]System_Bank']:getDividas(player, divida) -- elemento player, divida que deseja pesquisar
 exports['[HS]System_Bank']:getDividasAccount(account, divida) -- account do player, divida que deseja pesquisar
